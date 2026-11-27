@@ -1,7 +1,6 @@
 # citation-checker
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-citation-checker)](https://pypi.org/project/trysac-citation-checker/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-citation-checker)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u016-citation-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u016-citation-checker/actions/workflows/ci.yml)
 
 Check that each claim in a generated answer is supported by the passages it cites, with deterministic lexical and numeric checks and an optional LLM judge for borderline claims
@@ -12,10 +11,12 @@ RAG answers cite sources, but citations are often wrong: a claim cites a passage
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-citation-checker
+pip install "git+https://github.com/Trysac/u016-citation-checker"
 # or
-uv add trysac-citation-checker
+uv add "git+https://github.com/Trysac/u016-citation-checker"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
